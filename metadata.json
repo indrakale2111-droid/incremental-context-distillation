@@ -1,0 +1,8 @@
+{
+  "name": "img add of Incremental Context Distillation 2.0",
+  "description": "A demonstration of an LLM memory management technique using a tiered system of Short-Term Memory (STM) and Long-Term Memory (LTM) to enable long, coherent conversations with Google's Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
