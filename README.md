@@ -71,3 +71,5 @@ Instead of sending an ever-growing chat history to the model, older messages are
 ## Security Note
 
 Never commit API keys. `.env` files are listed in `.gitignore`. Anything prefixed with `VITE_` is bundled into the browser build, so use personal or restricted keys only.
+
+Maintained by indrakale2111-droid
